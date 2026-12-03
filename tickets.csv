@@ -1,0 +1,91 @@
+request,category
+"My computer takes several minutes to start up.",Technology
+"My laptop screen freezes when I open multiple programs.",Technology
+"The desktop computer keeps restarting unexpectedly.",Technology
+"My computer runs very slowly when browsing the internet.",Technology
+"The keyboard sometimes stops responding while typing.",Technology
+"My mouse cursor moves slowly across the screen.",Technology
+"My laptop overheats during normal use.",Technology
+"The computer shuts down when running large applications.",Technology
+"My monitor displays a black screen after startup.",Technology
+"The desktop makes unusual buzzing noises during operation.",Technology
+"My computer crashes whenever I open a certain application.",Technology
+"The laptop fan runs loudly even when no programs are open.",Technology
+"My computer takes too long to open files.",Technology
+"The screen flickers randomly while using the computer.",Technology
+"My laptop becomes unresponsive after waking from sleep mode.",Technology
+"The computer displays an error when installing software.",Technology
+"My desktop freezes during video playback.",Technology
+"The laptop battery drains quickly while running programs.",Technology
+"My computer has trouble detecting an external monitor.",Technology
+"The operating system becomes very slow after an update.",Technology
+"My computer randomly loses its display signal.",Technology
+"The desktop takes a long time to shut down.",Technology
+"My laptop struggles to run basic applications.",Technology
+"The computer crashes when several browser tabs are open.",Technology
+"My screen resolution keeps changing unexpectedly.",Technology
+"The computer does not recognize a connected USB device.",Technology
+"My laptop freezes whenever I use video editing software.",Technology
+"The desktop starts up but becomes stuck on the loading screen.",Technology
+"My computer performance drops significantly during the afternoon.",Technology
+"The system displays a blue error screen during startup.",Technology
+"I was charged twice for the same monthly subscription.",Billing
+"My latest invoice includes an unexpected service fee.",Billing
+"I need a refund for a payment that was processed incorrectly.",Billing
+"The amount on my monthly bill is higher than expected.",Billing
+"My invoice shows a charge for a service I did not purchase.",Billing
+"A payment was deducted from my balance but is not showing on my invoice.",Billing
+"I need a copy of my previous month's invoice.",Billing
+"My subscription renewal charge does not match the advertised price.",Billing
+"The billing statement includes an incorrect tax amount.",Billing
+"I was charged for an order that was canceled.",Billing
+"My refund has not appeared in the billing statement.",Billing
+"The invoice lists the wrong quantity of purchased services.",Billing
+"I need clarification about a processing fee on my bill.",Billing
+"My account was billed before the scheduled renewal date.",Billing
+"The payment receipt shows an incorrect total amount.",Billing
+"I accidentally paid an invoice twice.",Billing
+"The monthly subscription fee increased without an explanation.",Billing
+"I need to request a refund for an unused service.",Billing
+"My invoice is missing a discount that was previously applied.",Billing
+"The payment confirmation shows a different amount than expected.",Billing
+"I received a billing notice for a previous payment.",Billing
+"The final invoice includes an unexpected cancellation fee.",Billing
+"My refund request was marked as completed but the amount is missing.",Billing
+"The billing system generated two invoices for one purchase.",Billing
+"I need an updated invoice with the correct purchase amount.",Billing
+"A recurring charge appeared after the subscription was canceled.",Billing
+"The invoice total does not match the listed service prices.",Billing
+"My payment was declined but the invoice still shows it as paid.",Billing
+"I was charged for an additional month after my plan ended.",Billing
+"The receipt for my recent purchase was never generated.",Billing
+"I forgot my password and cannot access my account.",Account Access
+"My account locks after several unsuccessful login attempts.",Account Access
+"I am not receiving the password reset email.",Account Access
+"The login page keeps rejecting my correct password.",Account Access
+"I need help recovering access to my locked account.",Account Access
+"My password reset link has expired.",Account Access
+"I cannot remember which username I used to sign in.",Account Access
+"The verification code is not being accepted during login.",Account Access
+"I am unable to complete the account recovery process.",Account Access
+"My account is temporarily locked and I cannot sign in.",Account Access
+"The password change page keeps displaying an error.",Account Access
+"I cannot log in after changing my account password.",Account Access
+"My security verification step is not appearing.",Account Access
+"I accidentally entered the wrong password too many times.",Account Access
+"The account recovery email is not arriving in my inbox.",Account Access
+"I need assistance updating my forgotten login credentials.",Account Access
+"The website says my username cannot be found.",Account Access
+"My login session expires immediately after signing in.",Account Access
+"I cannot access my account because I lost my recovery code.",Account Access
+"The password reset process keeps returning me to the login page.",Account Access
+"My account verification code arrives after it expires.",Account Access
+"I am unable to sign in using my registered username.",Account Access
+"The system says my account credentials are invalid.",Account Access
+"I need to recover my account after forgetting my username and password.",Account Access
+"My account remains locked even after waiting for the lockout period.",Account Access
+"The login system does not recognize my updated password.",Account Access
+"I cannot complete two-step verification when accessing my account.",Account Access
+"The account recovery page will not accept my verification answers.",Account Access
+"I am being redirected to the sign-in page whenever I try to access my account.",Account Access
+"My password reset request is not generating a recovery link.",Account Access
